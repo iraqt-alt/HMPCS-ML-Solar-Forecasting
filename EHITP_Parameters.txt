@@ -1,0 +1,6 @@
+Algorithm: EHITP
+MaxIterations: 500
+PopulationSize: 50
+Alpha: 0.9
+Beta: 0.4
+Gamma: 0.3
